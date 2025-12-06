@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walnut & Banana Cake Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="logo-192.png">
+    <meta name="theme-color" content="#4b2c20">
+</head>
+<body>
+    <header>
+        <img src="logo-192.png" alt="Cake Icon" class="header-icon">
+        <h1>Walnut & Banana Cake Calculator</h1>
+    </header>
+
+    <main>
+        <section class="calculator-input">
+            <label for="flourAmount">Desired Flour (gms):</label>
+            <input type="number" id="flourAmount" value="200" placeholder="Enter grams" min="10" required>
+            <button onclick="calculateRecipe()">Calculate</button>
+        </section>
+
+        <section class="recipe-output">
+            <h2>Required Ingredients</h2>
+            <div id="results-table">
+                </div>
+            
+            <div class="instructions">
+                <h3>Baking Instructions:</h3>
+                <p>Bake for **30-35 minutes** at **180 degrees**.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Cake Calculator PWA | Recipe by Priyanka</p>
+        <button id="install-button" class="install-btn" style="display:none;">Install App</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
